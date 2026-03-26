@@ -26,6 +26,7 @@
 | `/project-stage-detect` | Automatically analyze project state, detect stage, identify gaps, and recommend next steps |
 | `/reverse-document` | Generate design or architecture documents from existing implementation (works backwards from code) |
 | `/team-combat` | Orchestrate combat team: game-designer + gameplay-programmer + ai-programmer + technical-artist + sound-designer + qa-tester |
+| `/team-systems` | Orchestrate systems team: systems-designer + economy-designer + gameplay-programmer + ui-programmer + analytics-engineer + qa-tester |
 | `/team-narrative` | Orchestrate narrative team: narrative-director + writer + world-builder + level-designer |
 | `/team-ui` | Orchestrate UI team: ux-designer + ui-programmer + art-director |
 | `/team-release` | Orchestrate release team: release-manager + qa-lead + devops-engineer + producer |

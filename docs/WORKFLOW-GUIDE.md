@@ -3,7 +3,7 @@
 > **How to go from zero to a shipped game using the Agent Architecture.**
 >
 > This guide walks you through every phase of game development using the
-> 48-agent system, 37 slash commands, and automated hooks. It assumes you
+> 48-agent system, 38 slash commands, and automated hooks. It assumes you
 > have Claude Code installed and are working from the project root.
 
 ---
@@ -865,6 +865,7 @@ Agent (coordinator): "Feature complete. Status:
 
 Other team skills work similarly:
 - `/team-narrative` -- Story content from structure to written dialogue
+- `/team-systems` -- Progression, crafting, economy, and other cross-cutting systems
 - `/team-ui` -- UI feature from wireframe to polished implementation
 - `/team-level` -- Level from layout to fully dressed with encounters
 - `/team-audio` -- Audio from direction to implemented events
@@ -1728,7 +1729,7 @@ conflicts go to `producer`.
 | **Assets** | `/asset-audit`, `/localize` |
 | **Release** | `/release-checklist`, `/launch-checklist`, `/changelog`, `/patch-notes`, `/hotfix` |
 | **Production** | `/milestone-review`, `/onboard` |
-| **Teams** | `/team-combat`, `/team-narrative`, `/team-ui`, `/team-release`, `/team-polish`, `/team-audio`, `/team-level` |
+| **Teams** | `/team-combat`, `/team-systems`, `/team-narrative`, `/team-ui`, `/team-release`, `/team-polish`, `/team-audio`, `/team-level` |
 
 ---
 
@@ -1767,6 +1768,7 @@ conflicts go to `producer`.
 3. /estimate to understand effort and risk
 4. Use the appropriate /team-* skill:
    - /team-combat for combat features
+   - /team-systems for crafting, progression, economy, and other cross-cutting systems
    - /team-narrative for story content
    - /team-ui for UI features
    - /team-level for new levels/areas
@@ -1831,7 +1833,7 @@ conflicts go to `producer`.
    Agents reference GDDs constantly.
 
 2. **Use team skills for cross-cutting features.** Don't try to manually
-   coordinate 4 agents yourself -- let `/team-combat`, `/team-narrative`,
+   coordinate 4 agents yourself -- let `/team-combat`, `/team-systems`, `/team-narrative`,
    etc. handle the orchestration.
 
 3. **Trust the rules system.** When a rule flags something in your code, fix

@@ -259,6 +259,7 @@ docs/examples/README.md
 .claude/skills/team-narrative/SKILL.md
 .claude/skills/team-polish/SKILL.md
 .claude/skills/team-release/SKILL.md
+.claude/skills/team-systems/SKILL.md
 .claude/skills/team-ui/SKILL.md
 .claude/hooks/log-agent.sh
 .claude/hooks/pre-compact.sh
